@@ -3,7 +3,10 @@
 import { useCallback, useEffect, useMemo, useState } from "react"
 import { History, ListChecks, Maximize2, Settings } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { useLocalStorage } from "@/hooks/use-local-storage"
+import {
+  RemoteStateProvider,
+  useRemoteStorage,
+} from "@/hooks/use-remote-storage"
 import { useTimer, type TimerComplete } from "@/hooks/use-timer"
 import {
   DEFAULT_POMODORO,
@@ -44,25 +47,33 @@ const uid = () =>
 const TIMER_QUICK_MINUTES = [5, 10, 15, 25, 45, 60]
 
 export function TempoApp() {
-  const [mode, setMode] = useLocalStorage<TimerMode>("tempo-mode", "pomodoro")
-  const [pomodoro, setPomodoro] = useLocalStorage<PomodoroSettings>(
+  return (
+    <RemoteStateProvider>
+      <TempoAppInner />
+    </RemoteStateProvider>
+  )
+}
+
+function TempoAppInner() {
+  const [mode, setMode] = useRemoteStorage<TimerMode>("tempo-mode", "pomodoro")
+  const [pomodoro, setPomodoro] = useRemoteStorage<PomodoroSettings>(
     "tempo-pomodoro",
     DEFAULT_POMODORO,
   )
-  const [settings, setSettings] = useLocalStorage<AppSettings>(
+  const [settings, setSettings] = useRemoteStorage<AppSettings>(
     "tempo-settings",
     DEFAULT_SETTINGS,
   )
-  const [label, setLabel] = useLocalStorage<string>("tempo-label", "")
-  const [checklist, setChecklist] = useLocalStorage<ChecklistItem[]>(
+  const [label, setLabel] = useRemoteStorage<string>("tempo-label", "")
+  const [checklist, setChecklist] = useRemoteStorage<ChecklistItem[]>(
     "tempo-checklist",
     [],
   )
-  const [customPresets, setCustomPresets] = useLocalStorage<Preset[]>(
+  const [customPresets, setCustomPresets] = useRemoteStorage<Preset[]>(
     "tempo-presets",
     [],
   )
-  const [history, setHistory] = useLocalStorage<SessionRecord[]>(
+  const [history, setHistory] = useRemoteStorage<SessionRecord[]>(
     "tempo-history",
     [],
   )
