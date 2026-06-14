@@ -290,18 +290,23 @@ export function TempoApp() {
       </header>
 
       {/* Hero */}
-      <div className="flex flex-1 flex-col items-center justify-center gap-6 px-5 pb-10">
+      <div className="flex flex-1 flex-col items-center justify-center gap-5 px-5 pb-8">
         <ModeSwitcher mode={mode} onChange={setMode} />
 
         <div className="w-full max-w-sm">
           <SessionLabel value={label} onChange={setLabel} />
         </div>
 
-        <TimerRing progress={timer.progress} dimmed={dimmedRing}>
-          <span className="text-xs font-medium tracking-widest text-muted-foreground uppercase">
+        <TimerRing
+          progress={timer.progress}
+          dimmed={dimmedRing}
+          scale={settings.timerScale}
+          vhGuard={42}
+        >
+          <span className="text-[clamp(0.625rem,3.4cqw,0.875rem)] font-medium tracking-widest text-muted-foreground uppercase">
             {phaseText}
           </span>
-          <span className="mt-1 font-mono text-6xl font-light tabular-nums tracking-tight sm:text-7xl">
+          <span className="mt-1 font-mono text-[clamp(2.75rem,19cqw,5.5rem)] font-light tabular-nums tracking-tight">
             {timeText}
           </span>
           {mode === "pomodoro" && (
@@ -367,6 +372,7 @@ export function TempoApp() {
         label={label}
         progress={timer.progress}
         dimmedRing={dimmedRing}
+        scale={settings.timerScale}
         isRunning={timer.isRunning}
         onToggle={timer.toggle}
         onReset={handleReset}

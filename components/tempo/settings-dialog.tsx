@@ -18,7 +18,13 @@ import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { cn } from "@/lib/utils"
-import type { AppSettings, PomodoroSettings, Preset } from "@/lib/tempo/types"
+import {
+  TIMER_SCALE_MAX,
+  TIMER_SCALE_MIN,
+  type AppSettings,
+  type PomodoroSettings,
+  type Preset,
+} from "@/lib/tempo/types"
 
 function DurationRow({
   label,
@@ -272,6 +278,28 @@ export function SettingsDialog({
           {/* General preferences */}
           <TabsContent value="general">
             <div className={cn("flex flex-col gap-5 px-1 py-2")}>
+              <div className="flex flex-col gap-2">
+                <div className="flex items-center justify-between">
+                  <Label className="text-sm">Timer size</Label>
+                  <span className="font-mono text-sm tabular-nums text-muted-foreground">
+                    {Math.round(settings.timerScale * 100)}%
+                  </span>
+                </div>
+                <Slider
+                  value={settings.timerScale}
+                  min={TIMER_SCALE_MIN}
+                  max={TIMER_SCALE_MAX}
+                  step={0.05}
+                  onValueChange={(v) =>
+                    setS({ timerScale: Array.isArray(v) ? v[0] : v })
+                  }
+                />
+                <p className="text-xs text-muted-foreground">
+                  Scales the timer ring up to a cap that won&apos;t cause
+                  scrolling on smaller screens.
+                </p>
+              </div>
+              <Separator />
               <ToggleRow
                 label="Completion sound"
                 description="Play a soft chime when a session ends."

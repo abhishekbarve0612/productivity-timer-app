@@ -46,7 +46,12 @@ export interface AppSettings {
   showClockSeconds: boolean
   /** default minutes for the countdown timer mode */
   timerMinutes: number
+  /** relative size of the timer ring, 1 = default (range 0.8–1.6) */
+  timerScale: number
 }
+
+export const TIMER_SCALE_MIN = 0.8
+export const TIMER_SCALE_MAX = 1.6
 
 export const DEFAULT_POMODORO: PomodoroSettings = {
   work: 25,
@@ -62,4 +67,5 @@ export const DEFAULT_SETTINGS: AppSettings = {
   notificationsEnabled: false,
   showClockSeconds: false,
   timerMinutes: 10,
+  timerScale: 1,
 }

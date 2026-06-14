@@ -9,6 +9,13 @@ interface TimerRingProps {
   children: React.ReactNode
   /** show the moving fill or a static subtle ring (stopwatch idle) */
   dimmed?: boolean
+  /** relative size multiplier applied to the px cap (1 = default) */
+  scale?: number
+  /** base px diameter at scale 1 */
+  baseMax?: number
+  /** viewport guards that prevent the ring from forcing a scrollbar */
+  vwGuard?: number
+  vhGuard?: number
 }
 
 export function TimerRing({
@@ -16,6 +23,10 @@ export function TimerRing({
   className,
   children,
   dimmed = false,
+  scale = 1,
+  baseMax = 320,
+  vwGuard = 82,
+  vhGuard = 52,
 }: TimerRingProps) {
   const size = 320
   const stroke = 10
@@ -23,10 +34,15 @@ export function TimerRing({
   const circumference = 2 * Math.PI * radius
   const offset = circumference * (1 - Math.min(1, Math.max(0, progress)))
 
+  // The viewport guards always win on small screens so scaling never
+  // introduces a scrollbar; the scaled px cap lets it grow on roomy screens.
+  const maxWidth = `min(${vwGuard}vw, ${vhGuard}vh, ${Math.round(baseMax * scale)}px)`
+
   return (
     <div
+      style={{ maxWidth }}
       className={cn(
-        "relative flex aspect-square w-full max-w-[min(68vw,320px)] items-center justify-center",
+        "@container relative flex aspect-square w-full items-center justify-center",
         className,
       )}
     >

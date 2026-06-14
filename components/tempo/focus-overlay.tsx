@@ -18,6 +18,7 @@ export function FocusOverlay({
   onSkip,
   showSkip,
   onExit,
+  scale = 1,
 }: {
   active: boolean
   timeText: string
@@ -31,6 +32,7 @@ export function FocusOverlay({
   onSkip?: () => void
   showSkip?: boolean
   onExit: () => void
+  scale?: number
 }) {
   if (!active) return null
 
@@ -60,9 +62,11 @@ export function FocusOverlay({
       <TimerRing
         progress={progress}
         dimmed={dimmedRing}
-        className="max-w-[min(80vw,520px)]"
+        scale={scale}
+        baseMax={520}
+        vhGuard={62}
       >
-        <span className="font-mono text-7xl font-light tabular-nums tracking-tight sm:text-8xl">
+        <span className="font-mono text-[clamp(3rem,20cqw,7rem)] font-light tabular-nums tracking-tight">
           {timeText}
         </span>
       </TimerRing>
