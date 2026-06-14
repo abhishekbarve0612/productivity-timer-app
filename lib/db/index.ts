@@ -6,9 +6,12 @@ import * as schema from "./schema"
 // the database stores one global, shared state used by every instance.
 const globalForDb = globalThis as unknown as { pool?: Pool }
 
+// The Vercel Neon integration injects POSTGRES_URL; fall back to DATABASE_URL
+// for local/manual setups.
+const connectionString = process.env.POSTGRES_URL ?? process.env.DATABASE_URL
+
 export const pool =
-  globalForDb.pool ??
-  new Pool({ connectionString: process.env.DATABASE_URL })
+  globalForDb.pool ?? new Pool({ connectionString })
 
 if (process.env.NODE_ENV !== "production") globalForDb.pool = pool
 

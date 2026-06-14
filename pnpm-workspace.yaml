@@ -1,0 +1,5 @@
+# Packages allowed to run install/build scripts.
+# sharp is used by Next.js for image optimization; msw ships a postinstall.
+allowBuilds:
+  msw: true
+  sharp: true
