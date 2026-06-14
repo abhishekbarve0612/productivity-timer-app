@@ -26,7 +26,7 @@ export function TimerRing({
   return (
     <div
       className={cn(
-        "relative flex aspect-square w-full max-w-[min(80vw,420px)] items-center justify-center",
+        "relative flex aspect-square w-full max-w-[min(68vw,320px)] items-center justify-center",
         className,
       )}
     >

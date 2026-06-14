@@ -290,7 +290,7 @@ export function TempoApp() {
       </header>
 
       {/* Hero */}
-      <div className="flex flex-1 flex-col items-center justify-center gap-8 px-5 pb-16">
+      <div className="flex flex-1 flex-col items-center justify-center gap-6 px-5 pb-10">
         <ModeSwitcher mode={mode} onChange={setMode} />
 
         <div className="w-full max-w-sm">
