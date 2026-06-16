@@ -1,0 +1,106 @@
+# XcodeGen spec — run `xcodegen generate` in this folder to produce Tempo.xcodeproj.
+#
+# Why XcodeGen? An .xcodeproj is a large, machine-generated file that is painful
+# to hand-edit and merge. This YAML is the human-readable source of truth; the
+# project is regenerated from it. Install with `brew install xcodegen`.
+#
+# Four targets:
+#   TempoIOS         – the iPhone/iPad app
+#   TempoMac         – the macOS app (window + menu bar)
+#   TempoWidgetsIOS  – iOS widget extension (home + lock screen + Live Activity)
+#   TempoWidgetsMac  – macOS widget extension (desktop widgets)
+#
+# Set DEVELOPMENT_TEAM below (or in Xcode → Signing) to your Apple Team ID.
+# See docs/00-getting-started.md.
+
+name: Tempo
+
+options:
+  bundleIdPrefix: app.tempo
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""        # <-- put your Apple Team ID here
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: Tempo
+
+# Reusable lists of the Shared files each membership needs. The widget extension
+# deliberately excludes the app-only services (e.g. ScreenWake uses
+# UIApplication.shared, which is banned in app extensions).
+targetTemplates:
+  WidgetSources:
+    sources:
+      - path: Shared/Models
+      - path: Shared/Core/AppGroup.swift
+      - path: Shared/Core/TimerSnapshot.swift
+      - path: Shared/Core/TimerActivityAttributes.swift
+      - path: Shared/Helpers/Formatting.swift
+      - path: Shared/Store/Persisted.swift
+      - path: Shared/Theme/Theme.swift
+      - path: Shared/Views/CycleDots.swift
+      - path: Widgets
+
+targets:
+  # ---------------------------------------------------------------- iOS app
+  TempoIOS:
+    type: application
+    platform: iOS
+    sources:
+      - Shared
+      - iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tempo
+        CODE_SIGN_ENTITLEMENTS: Config/iOS.entitlements
+        INFOPLIST_KEY_NSSupportsLiveActivities: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    dependencies:
+      - target: TempoWidgetsIOS
+
+  # -------------------------------------------------------------- macOS app
+  TempoMac:
+    type: application
+    platform: macOS
+    sources:
+      - Shared
+      - macOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tempo
+        CODE_SIGN_ENTITLEMENTS: Config/macOS.entitlements
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+    dependencies:
+      - target: TempoWidgetsMac
+
+  # ----------------------------------------------------- iOS widget extension
+  TempoWidgetsIOS:
+    type: app-extension
+    platform: iOS
+    templates: [WidgetSources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tempo.widgets
+        CODE_SIGN_ENTITLEMENTS: Config/iOS.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Config/Widgets-Info.plist
+
+  # --------------------------------------------------- macOS widget extension
+  TempoWidgetsMac:
+    type: app-extension
+    platform: macOS
+    templates: [WidgetSources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tempo.widgets
+        CODE_SIGN_ENTITLEMENTS: Config/macOS.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Config/Widgets-Info.plist
