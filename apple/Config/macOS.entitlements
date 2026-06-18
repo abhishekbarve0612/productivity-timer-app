@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- macOS requires the sandbox to be on to use App Groups (unless you
+         prefix the group with your team id). Sandbox does NOT block the IOKit
+         display-sleep assertion or NSSound we use. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.app.tempo</string>
+    </array>
+</dict>
+</plist>
