@@ -14,7 +14,7 @@ import ActivityKit
 /// This type must compile in *both* the app target (which starts/updates the
 /// activity) and the widget extension target (which renders it), so it lives in
 /// `Shared/`. See `docs/05-live-activity.md`.
-#if canImport(ActivityKit)
+#if canImport(ActivityKit) && os(iOS)
 struct TimerActivityAttributes: ActivityAttributes {
     public struct ContentState: Codable, Hashable {
         /// "Focus", "Short Break", … shown as the activity's headline.

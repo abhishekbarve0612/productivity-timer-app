@@ -50,6 +50,18 @@ struct SettingsView: View {
                             Spacer()
                             Text("\(preset.work)/\(preset.shortBreak)/\(preset.longBreak)")
                                 .foregroundStyle(.secondary).font(.caption.monospaced())
+                            #if os(macOS)
+                            // macOS Lists have no swipe-to-delete, so give each
+                            // preset an explicit delete button.
+                            Button(role: .destructive) {
+                                store.deletePreset(id: preset.id)
+                            } label: {
+                                Image(systemName: "trash")
+                            }
+                            .buttonStyle(.borderless)
+                            .foregroundStyle(.red)
+                            .help("Delete preset")
+                            #endif
                         }
                     }
                     .onDelete { idx in
@@ -61,6 +73,7 @@ struct SettingsView: View {
                     }
                 }
             }
+            .formStyle(.grouped)
             .navigationTitle("Settings")
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
@@ -68,6 +81,13 @@ struct SettingsView: View {
                 }
             }
         }
+        // A macOS sheet shrinks to its content's intrinsic size, and a `Form`
+        // has no natural width — without this the settings pane comes up tiny
+        // and the rows render cramped/overlapping. iOS sizes itself to the
+        // screen, so this is macOS-only.
+        #if os(macOS)
+        .frame(minWidth: 460, idealWidth: 480, minHeight: 560, idealHeight: 660)
+        #endif
     }
 
     private func stepper(_ title: String, value: Binding<Int>, range: ClosedRange<Int>, unit: String) -> some View {

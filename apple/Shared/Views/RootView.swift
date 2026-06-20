@@ -82,9 +82,15 @@ struct RootView: View {
         #if os(iOS)
         .background(Color(.systemBackground))
         #endif
-        .fullScreenCoverCompat(isPresented: $store.focusMode) {
-            FocusView()
+        #if os(iOS)
+        .fullScreenCover(isPresented: $store.focusMode) {
+            FocusView(onExit: { store.focusMode = false })
         }
+        #elseif os(macOS)
+        // macOS gets a true screensaver-style overlay window (see FocusWindow),
+        // not a sheet — so the whole display blacks out behind the timer.
+        .background(FocusWindowBridge(isPresented: store.focusMode, store: store))
+        #endif
         .sheet(isPresented: $showChecklist) { ChecklistView() }
         .sheet(isPresented: $showSettings) { SettingsView() }
         .sheet(isPresented: $showHistory) { HistoryView() }
@@ -130,21 +136,5 @@ struct RootView: View {
         case .stopwatch:
             EmptyView()
         }
-    }
-}
-
-// MARK: - Cross-platform full-screen cover
-
-extension View {
-    /// `fullScreenCover` exists only on iOS; on macOS fall back to a sheet.
-    @ViewBuilder
-    func fullScreenCoverCompat<Content: View>(
-        isPresented: Binding<Bool>, @ViewBuilder content: @escaping () -> Content
-    ) -> some View {
-        #if os(iOS)
-        fullScreenCover(isPresented: isPresented, content: content)
-        #else
-        sheet(isPresented: isPresented, content: content)
-        #endif
     }
 }

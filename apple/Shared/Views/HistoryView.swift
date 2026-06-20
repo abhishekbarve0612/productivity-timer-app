@@ -50,6 +50,9 @@ struct HistoryView: View {
                 }
             }
         }
+        #if os(macOS)
+        .frame(minWidth: 440, idealWidth: 480, minHeight: 500, idealHeight: 620)
+        #endif
     }
 
     private func title(for r: SessionRecord) -> String {

@@ -9,7 +9,9 @@ struct WallClock: View {
 
     var body: some View {
         TimelineView(.periodic(from: .now, by: showSeconds ? 1 : 60)) { context in
-            Text(context.date, format: .dateTime.hour().minute().second(showSeconds ? .twoDigits : .omitted))
+            Text(context.date, format: showSeconds
+                ? .dateTime.hour().minute().second()
+                : .dateTime.hour().minute())
                 .font(.system(.title3, design: .rounded))
                 .monospacedDigit()
                 .foregroundStyle(.secondary)

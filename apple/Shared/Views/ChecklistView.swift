@@ -19,18 +19,32 @@ struct ChecklistView: View {
 
                 Section {
                     ForEach(store.checklist) { item in
-                        Button {
-                            store.toggleItem(id: item.id)
-                        } label: {
-                            HStack {
-                                Image(systemName: item.done ? "checkmark.circle.fill" : "circle")
-                                    .foregroundStyle(item.done ? .green : .secondary)
-                                Text(item.text)
-                                    .strikethrough(item.done)
-                                    .foregroundStyle(item.done ? .secondary : .primary)
+                        HStack {
+                            Button {
+                                store.toggleItem(id: item.id)
+                            } label: {
+                                HStack {
+                                    Image(systemName: item.done ? "checkmark.circle.fill" : "circle")
+                                        .foregroundStyle(item.done ? .green : .secondary)
+                                    Text(item.text)
+                                        .strikethrough(item.done)
+                                        .foregroundStyle(item.done ? .secondary : .primary)
+                                }
                             }
+                            .buttonStyle(.plain)
+                            #if os(macOS)
+                            Spacer()
+                            // macOS Lists have no swipe-to-delete.
+                            Button(role: .destructive) {
+                                store.deleteItem(id: item.id)
+                            } label: {
+                                Image(systemName: "trash")
+                            }
+                            .buttonStyle(.borderless)
+                            .foregroundStyle(.secondary)
+                            .help("Delete task")
+                            #endif
                         }
-                        .buttonStyle(.plain)
                     }
                     .onDelete { idx in
                         idx.map { store.checklist[$0].id }.forEach(store.deleteItem)
@@ -52,6 +66,9 @@ struct ChecklistView: View {
                 }
             }
         }
+        #if os(macOS)
+        .frame(minWidth: 420, idealWidth: 440, minHeight: 460, idealHeight: 560)
+        #endif
     }
 
     private var trimmed: String { newItem.trimmingCharacters(in: .whitespaces) }

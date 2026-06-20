@@ -3,25 +3,30 @@ import SwiftUI
 /// The menu-bar label: a live `MM:SS` next to a phase-tinted dot while running,
 /// or just the app glyph when idle.
 ///
-/// `TimelineView(.periodic)` ticks the label every second *independently* of the
-/// engine's own 0.2s timer, so the menu bar stays current even when the main
-/// window is closed.
+/// The label reads the `@Observable` engine's state directly (`isRunning`,
+/// `displaySec`, `phase`), so SwiftUI re-renders it whenever the engine ticks —
+/// no separate timer needed.
+///
+/// IMPORTANT: do **not** wrap this in a `TimelineView` (or any self-invalidating
+/// view). In a `MenuBarExtra` with `.menuBarExtraStyle(.window)`, a label that
+/// continuously requests updates drives SwiftUI into an infinite
+/// `requestUpdate → setImage → requestUpdate` loop: it re-renders the
+/// status-bar button image forever, pinning the main thread (memory ballooned to
+/// ~1 GB) so the app window never draws. The engine's own observation is enough.
 struct MenuBarLabel: View {
     @Environment(AppStore.self) private var store
     private var engine: TimerEngine { store.engine }
 
     var body: some View {
-        TimelineView(.periodic(from: .now, by: 1)) { _ in
-            if engine.isRunning {
-                HStack(spacing: 4) {
-                    Image(systemName: "circle.fill")
-                        .font(.system(size: 7))
-                        .foregroundStyle(Theme.accent(for: store.mode, phase: engine.phase))
-                    Text(Formatting.time(engine.displaySec)).monospacedDigit()
-                }
-            } else {
-                Image(systemName: "timer")
+        if engine.isRunning {
+            HStack(spacing: 4) {
+                Image(systemName: "circle.fill")
+                    .font(.system(size: 7))
+                    .foregroundStyle(Theme.accent(for: store.mode, phase: engine.phase))
+                Text(Formatting.time(engine.displaySec)).monospacedDigit()
             }
+        } else {
+            Image(systemName: "timer")
         }
     }
 }

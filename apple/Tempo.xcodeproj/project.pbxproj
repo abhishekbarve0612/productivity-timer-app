@@ -1,0 +1,950 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00DD1E95A94DD3EA94076760 /* TimerActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA40C028905B40E4D284593D /* TimerActivityAttributes.swift */; };
+		02428A92C9DA8E31237A0585 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D2D2A681983B5FDAE6AE7B /* Haptics.swift */; };
+		032EB12D5F229DEBBD0D4F32 /* MenuBarContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65D69D53FA546109B2D0D25 /* MenuBarContent.swift */; };
+		037320D12D6D2522FD62A3EE /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D4329C56B50F06F60DABBAA /* Preset.swift */; };
+		03A3799C0E4B63E6676D63F9 /* ModeSwitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B453B3A6B0F7B58C1905256 /* ModeSwitcher.swift */; };
+		052312ACF506D742CA1B3C83 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2302D69389990298186F6C /* ChecklistItem.swift */; };
+		0756A94B3F3573D084E11631 /* TimerRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56903EC207C42986E38A6542 /* TimerRing.swift */; };
+		0CDB25C298377D03D6CE6EDD /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED9C6AF66704DBC1C20A875A /* NotificationManager.swift */; };
+		0DB42422B1A17102F8B05719 /* TempoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1659597C6AC7F808F6855D5 /* TempoWidgetBundle.swift */; };
+		0DD544C5F13B91497A8C3B50 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0034BD83A7F1B410A0C5C6A /* Sound.swift */; };
+		137335A8C73DA5A951BB8870 /* PresetBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16EE0287E70A8A79B753BFA4 /* PresetBar.swift */; };
+		1626D8F2C7DF0D42D274293C /* TimerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A28ACAF88984D85DB399957A /* TimerWidget.swift */; };
+		185CBB656BB6572437718976 /* WallClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0A1617E562F1FC252DABD5 /* WallClock.swift */; };
+		1AD7C604E245FAFF9F9CB052 /* TimerActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA40C028905B40E4D284593D /* TimerActivityAttributes.swift */; };
+		1C7A5BB1BD77D63AE62DA6C3 /* Persisted.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A6C4C8F109FA2056CBCB13 /* Persisted.swift */; };
+		1F0F0F8800AE03AE2607F3D3 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED9C6AF66704DBC1C20A875A /* NotificationManager.swift */; };
+		231C2161D394CA9B9D4DE040 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80215ADDC96C8F4D6777580 /* AppSettings.swift */; };
+		263BB8C71AD2E9D9B6B9ED3C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1866702E704F32B012D48C74 /* RootView.swift */; };
+		2A00453B4E51DDEFCABB7665 /* TimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE6FF3450731A62932108712 /* TimerEngine.swift */; };
+		2AD880B190801F618B1D5E26 /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75B7484112FB9B872EA7298 /* TimerSnapshot.swift */; };
+		2CFB5C733B41DDAAF67328B6 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F101BDD14BAE92B2705DAD22 /* HistoryView.swift */; };
+		2FDBDE6594CF5B1B69E4D243 /* SessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E5CD92380EDBF6E4820CEC /* SessionRecord.swift */; };
+		302C9A946D6E406057CBB49D /* TimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE6FF3450731A62932108712 /* TimerEngine.swift */; };
+		32B29FCDD32992232937F411 /* PomodoroSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196AD55AB2D39FBE4677BB0C /* PomodoroSettings.swift */; };
+		380640E6BC52CAF00A53C658 /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D4329C56B50F06F60DABBAA /* Preset.swift */; };
+		39B06A4255A192BAEA6BCF61 /* SessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E5CD92380EDBF6E4820CEC /* SessionRecord.swift */; };
+		3A4E4BF0BF8A4A8B0CF486A7 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2302D69389990298186F6C /* ChecklistItem.swift */; };
+		3B93A24EA09C1E4A32B30567 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80215ADDC96C8F4D6777580 /* AppSettings.swift */; };
+		3B96E304D57D1C18EFDA07B6 /* TimerControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = B41AFD8D04137B1CA622FD91 /* TimerControls.swift */; };
+		41956B934084D937977ACF01 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F101BDD14BAE92B2705DAD22 /* HistoryView.swift */; };
+		43345B906C241C49B7CA04F8 /* PresetBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16EE0287E70A8A79B753BFA4 /* PresetBar.swift */; };
+		43ADA4A80D22D5D5B2A05BB1 /* WallClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0A1617E562F1FC252DABD5 /* WallClock.swift */; };
+		443A8A24557EF45A22091B1A /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75B7484112FB9B872EA7298 /* TimerSnapshot.swift */; };
+		47CD392DF791AE98656D429E /* SessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E5CD92380EDBF6E4820CEC /* SessionRecord.swift */; };
+		4A931CC074A5DBA37FD3DE0B /* ProductivityTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A4B2AA7C3FB8D307214FA1 /* ProductivityTimerApp.swift */; };
+		4B03D3AFA2AD9CC11B7EF9C9 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976B557C1599B112A17AA498 /* FocusView.swift */; };
+		4B8B85EFBA55351580D53848 /* TimerMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3121640A23AE179E120754 /* TimerMode.swift */; };
+		4EAB3F37B806D4CEF2338D67 /* TimerMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3121640A23AE179E120754 /* TimerMode.swift */; };
+		5448932DBCCE2C40C1AF07B5 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = B845567B2DA95EAAB326D970 /* Formatting.swift */; };
+		5537C153041276177CBB6274 /* TimerMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3121640A23AE179E120754 /* TimerMode.swift */; };
+		584BAE3BC247D54BB83FFD8A /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1665E8440D06FF3FB66041DE /* ChecklistView.swift */; };
+		5A9CC5AC7E4D20970BE8ECB9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4462CB6F516AC97135B567AB /* Theme.swift */; };
+		5D37B4BA7F50402B2DD6D82E /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABEE7D5471979A984CF7BE69 /* LiveActivityController.swift */; };
+		617C79DEBDFA7E9E30876E96 /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABEE7D5471979A984CF7BE69 /* LiveActivityController.swift */; };
+		66794C55E550B5F46C19017A /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = B845567B2DA95EAAB326D970 /* Formatting.swift */; };
+		6C850733F2CBCB91A3582966 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = B845567B2DA95EAAB326D970 /* Formatting.swift */; };
+		6DEA1AF35CE7758157E69382 /* CycleDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202CD976F33F1DD5F4E2209F /* CycleDots.swift */; };
+		71825D3A87B7CD335F0951E1 /* PomodoroSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196AD55AB2D39FBE4677BB0C /* PomodoroSettings.swift */; };
+		7259D191E478AC96E199C4A9 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA49A951EF4EB5698FA3F08 /* AppGroup.swift */; };
+		735053E4457A00FA2B9455D3 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4462CB6F516AC97135B567AB /* Theme.swift */; };
+		777693BA1308AA63FFE6E2C5 /* ProductivityTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187F28803BDA44C699D1508F /* ProductivityTimerApp.swift */; };
+		7C4986F65621439457A1550E /* TempoWidgetsIOS.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BD0634E3CF169BFB45DC0763 /* TempoWidgetsIOS.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8BA125F1CB6D642181655B86 /* ScreenWake.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0813A5BF563C8AFC73D7600 /* ScreenWake.swift */; };
+		8CCBD945A17BF9DB0AE65F1A /* TempoWidgetsMac.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 795E422D77546B6F45AFE9C3 /* TempoWidgetsMac.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9145A87FA82655C286AAA44E /* PomodoroSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196AD55AB2D39FBE4677BB0C /* PomodoroSettings.swift */; };
+		938A61DBFDE46287FB599E60 /* TimerLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81268A33A7E874ECDC51DE26 /* TimerLiveActivity.swift */; };
+		9982DEBB850BA30577782E77 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80215ADDC96C8F4D6777580 /* AppSettings.swift */; };
+		9B511871D45C95BB1B910870 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4462CB6F516AC97135B567AB /* Theme.swift */; };
+		A0F98B74ED671FDA42C54F82 /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75B7484112FB9B872EA7298 /* TimerSnapshot.swift */; };
+		A38D1404021C70F5CE77CE57 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0EDC9E230F4F4350EE8F57 /* SettingsView.swift */; };
+		A68D5CBA4C9EF566BAEC7CB5 /* TimerMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE3121640A23AE179E120754 /* TimerMode.swift */; };
+		AA8BFC1A8AE1BFF9C4F29F9F /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D4329C56B50F06F60DABBAA /* Preset.swift */; };
+		AC28C215A21CF0A4974F8EA8 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1665E8440D06FF3FB66041DE /* ChecklistView.swift */; };
+		AD316E2AAD3C431BA5FEC8C8 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4462CB6F516AC97135B567AB /* Theme.swift */; };
+		ADA8FC043D93A53F1FF7B55F /* TimerControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = B41AFD8D04137B1CA622FD91 /* TimerControls.swift */; };
+		AFEA0F503003BD356E29CA6A /* TempoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1659597C6AC7F808F6855D5 /* TempoWidgetBundle.swift */; };
+		B03944629FF53BD3EA18012B /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA49A951EF4EB5698FA3F08 /* AppGroup.swift */; };
+		B1C856E09E1B90A9F3A03E29 /* CycleDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202CD976F33F1DD5F4E2209F /* CycleDots.swift */; };
+		B62FC58BA3C3DFD60E72BD3A /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976B557C1599B112A17AA498 /* FocusView.swift */; };
+		B800E8D61D674CDFACAD69D3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00975678024B7321A460D81A /* Assets.xcassets */; };
+		BA51C4778B5079A92EC6FDC3 /* TimerSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75B7484112FB9B872EA7298 /* TimerSnapshot.swift */; };
+		BAFC65BFE8424C50CE6BA6B1 /* TimerLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81268A33A7E874ECDC51DE26 /* TimerLiveActivity.swift */; };
+		C3056CE5A6600A777C7E98D1 /* CycleDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202CD976F33F1DD5F4E2209F /* CycleDots.swift */; };
+		C3A93B2E26CFA2ED8DA97B85 /* FocusWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B1B60B1A42A6C6C8ADC5C0 /* FocusWindow.swift */; };
+		C5ADC2CD06D8C31F9A463DA7 /* TimerRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56903EC207C42986E38A6542 /* TimerRing.swift */; };
+		C5E3566D3D26D81101D149AD /* ModeSwitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B453B3A6B0F7B58C1905256 /* ModeSwitcher.swift */; };
+		C850B9E73B7E25D9DF73024F /* CycleDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202CD976F33F1DD5F4E2209F /* CycleDots.swift */; };
+		C88EB544468559E4EE01293D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0EDC9E230F4F4350EE8F57 /* SettingsView.swift */; };
+		CCBED5EE0E4A05F45FF40BB6 /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D4329C56B50F06F60DABBAA /* Preset.swift */; };
+		CCE122F751CA580F6053F943 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80215ADDC96C8F4D6777580 /* AppSettings.swift */; };
+		D32E860FE2BEB08AA482E0D7 /* TimerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A28ACAF88984D85DB399957A /* TimerWidget.swift */; };
+		D831BCB82974B1AC69839884 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2302D69389990298186F6C /* ChecklistItem.swift */; };
+		D8515117F8455E51E475017A /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D2D2A681983B5FDAE6AE7B /* Haptics.swift */; };
+		D8BF7F98E4CAAF1385690AD2 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC443B5379F3F55AC93045D /* AppStore.swift */; };
+		D99B176C42961E231A9FD837 /* ScreenWake.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0813A5BF563C8AFC73D7600 /* ScreenWake.swift */; };
+		DC7C64FC0E24E215A6BFE8A6 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0034BD83A7F1B410A0C5C6A /* Sound.swift */; };
+		DCE0BB18B4B1D175FB1A9353 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2302D69389990298186F6C /* ChecklistItem.swift */; };
+		DDB0A9DE3164B5E21E71A6D8 /* TimerActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA40C028905B40E4D284593D /* TimerActivityAttributes.swift */; };
+		E2C8427156E9749B7F28D5D5 /* Persisted.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A6C4C8F109FA2056CBCB13 /* Persisted.swift */; };
+		E3F502AA774707E05F56BA76 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC443B5379F3F55AC93045D /* AppStore.swift */; };
+		E4E1A196020F2F804BB9A0A8 /* Persisted.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A6C4C8F109FA2056CBCB13 /* Persisted.swift */; };
+		E5EABFE7007AF9ABED168E35 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA49A951EF4EB5698FA3F08 /* AppGroup.swift */; };
+		E5F804335B9D87855A28ED29 /* PomodoroSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196AD55AB2D39FBE4677BB0C /* PomodoroSettings.swift */; };
+		E72A49967B2B83D2EE2806A5 /* TimerActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA40C028905B40E4D284593D /* TimerActivityAttributes.swift */; };
+		F262DEA3DD9356C84B440EBD /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1866702E704F32B012D48C74 /* RootView.swift */; };
+		F58FBB1F35E545C833287D03 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = B845567B2DA95EAAB326D970 /* Formatting.swift */; };
+		F5D44C98DE801C06EB921F66 /* Persisted.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44A6C4C8F109FA2056CBCB13 /* Persisted.swift */; };
+		F665F5BBE9D47F024AC60E65 /* SessionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E5CD92380EDBF6E4820CEC /* SessionRecord.swift */; };
+		F6B6438534CBF94377DF07F3 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA49A951EF4EB5698FA3F08 /* AppGroup.swift */; };
+		F855F2DD670572762BE25857 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00975678024B7321A460D81A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		19E31273B351708D87C7F9CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD30179AB18F679D26066274 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C682A48C076C0587EA97D4AA;
+			remoteInfo = TempoWidgetsIOS;
+		};
+		2745CCF93EB9CCB8B9BC744D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD30179AB18F679D26066274 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 330F34C4243BDD8E813D4FBE;
+			remoteInfo = TempoWidgetsMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CC28466E7BE068DACE25C1A8 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7C4986F65621439457A1550E /* TempoWidgetsIOS.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1B0EF36D3FE9A2F437CB1BB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8CCBD945A17BF9DB0AE65F1A /* TempoWidgetsMac.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00975678024B7321A460D81A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		09B1B60B1A42A6C6C8ADC5C0 /* FocusWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusWindow.swift; sourceTree = "<group>"; };
+		1665E8440D06FF3FB66041DE /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		16EE0287E70A8A79B753BFA4 /* PresetBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetBar.swift; sourceTree = "<group>"; };
+		1866702E704F32B012D48C74 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		187F28803BDA44C699D1508F /* ProductivityTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductivityTimerApp.swift; sourceTree = "<group>"; };
+		196AD55AB2D39FBE4677BB0C /* PomodoroSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroSettings.swift; sourceTree = "<group>"; };
+		1D4329C56B50F06F60DABBAA /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
+		202CD976F33F1DD5F4E2209F /* CycleDots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleDots.swift; sourceTree = "<group>"; };
+		21E5CD92380EDBF6E4820CEC /* SessionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRecord.swift; sourceTree = "<group>"; };
+		4462CB6F516AC97135B567AB /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		44A6C4C8F109FA2056CBCB13 /* Persisted.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persisted.swift; sourceTree = "<group>"; };
+		56903EC207C42986E38A6542 /* TimerRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerRing.swift; sourceTree = "<group>"; };
+		5E0EDC9E230F4F4350EE8F57 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5FC443B5379F3F55AC93045D /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		795E422D77546B6F45AFE9C3 /* TempoWidgetsMac.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TempoWidgetsMac.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		81268A33A7E874ECDC51DE26 /* TimerLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerLiveActivity.swift; sourceTree = "<group>"; };
+		8B453B3A6B0F7B58C1905256 /* ModeSwitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSwitcher.swift; sourceTree = "<group>"; };
+		8FA49A951EF4EB5698FA3F08 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		95DE6122398FEC444E9B21BC /* TempoMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TempoMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		976B557C1599B112A17AA498 /* FocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
+		98D2D2A681983B5FDAE6AE7B /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		A28ACAF88984D85DB399957A /* TimerWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerWidget.swift; sourceTree = "<group>"; };
+		A75B7484112FB9B872EA7298 /* TimerSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSnapshot.swift; sourceTree = "<group>"; };
+		A80215ADDC96C8F4D6777580 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		AA0A1617E562F1FC252DABD5 /* WallClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallClock.swift; sourceTree = "<group>"; };
+		ABEE7D5471979A984CF7BE69 /* LiveActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityController.swift; sourceTree = "<group>"; };
+		B0034BD83A7F1B410A0C5C6A /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		B0A4B2AA7C3FB8D307214FA1 /* ProductivityTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductivityTimerApp.swift; sourceTree = "<group>"; };
+		B1659597C6AC7F808F6855D5 /* TempoWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoWidgetBundle.swift; sourceTree = "<group>"; };
+		B41AFD8D04137B1CA622FD91 /* TimerControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerControls.swift; sourceTree = "<group>"; };
+		B845567B2DA95EAAB326D970 /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		BA40C028905B40E4D284593D /* TimerActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerActivityAttributes.swift; sourceTree = "<group>"; };
+		BD0634E3CF169BFB45DC0763 /* TempoWidgetsIOS.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TempoWidgetsIOS.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0813A5BF563C8AFC73D7600 /* ScreenWake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenWake.swift; sourceTree = "<group>"; };
+		CD2302D69389990298186F6C /* ChecklistItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistItem.swift; sourceTree = "<group>"; };
+		CE6FF3450731A62932108712 /* TimerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEngine.swift; sourceTree = "<group>"; };
+		DD684D6C67955C48D541D7D4 /* TempoIOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TempoIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED9C6AF66704DBC1C20A875A /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		F101BDD14BAE92B2705DAD22 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		F65D69D53FA546109B2D0D25 /* MenuBarContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContent.swift; sourceTree = "<group>"; };
+		FE3121640A23AE179E120754 /* TimerMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerMode.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		10E2F5A350577413076F04B4 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				B1659597C6AC7F808F6855D5 /* TempoWidgetBundle.swift */,
+				81268A33A7E874ECDC51DE26 /* TimerLiveActivity.swift */,
+				A28ACAF88984D85DB399957A /* TimerWidget.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		2C66308E8A9DC8C1999075F4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				8FA49A951EF4EB5698FA3F08 /* AppGroup.swift */,
+				BA40C028905B40E4D284593D /* TimerActivityAttributes.swift */,
+				CE6FF3450731A62932108712 /* TimerEngine.swift */,
+				A75B7484112FB9B872EA7298 /* TimerSnapshot.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		35925F593F75A679BD374832 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				4462CB6F516AC97135B567AB /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		3A8C1283C4E1BB4F6855D353 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				09B1B60B1A42A6C6C8ADC5C0 /* FocusWindow.swift */,
+				F65D69D53FA546109B2D0D25 /* MenuBarContent.swift */,
+				B0A4B2AA7C3FB8D307214FA1 /* ProductivityTimerApp.swift */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		4E151641D661CADAB87EE727 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1665E8440D06FF3FB66041DE /* ChecklistView.swift */,
+				202CD976F33F1DD5F4E2209F /* CycleDots.swift */,
+				976B557C1599B112A17AA498 /* FocusView.swift */,
+				F101BDD14BAE92B2705DAD22 /* HistoryView.swift */,
+				8B453B3A6B0F7B58C1905256 /* ModeSwitcher.swift */,
+				16EE0287E70A8A79B753BFA4 /* PresetBar.swift */,
+				1866702E704F32B012D48C74 /* RootView.swift */,
+				5E0EDC9E230F4F4350EE8F57 /* SettingsView.swift */,
+				B41AFD8D04137B1CA622FD91 /* TimerControls.swift */,
+				56903EC207C42986E38A6542 /* TimerRing.swift */,
+				AA0A1617E562F1FC252DABD5 /* WallClock.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		551138FD8DA4B1DC4CE1CC90 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DD684D6C67955C48D541D7D4 /* TempoIOS.app */,
+				95DE6122398FEC444E9B21BC /* TempoMac.app */,
+				BD0634E3CF169BFB45DC0763 /* TempoWidgetsIOS.appex */,
+				795E422D77546B6F45AFE9C3 /* TempoWidgetsMac.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		71ECBA7403E99AB249208AA4 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				5FC443B5379F3F55AC93045D /* AppStore.swift */,
+				44A6C4C8F109FA2056CBCB13 /* Persisted.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		892F566EA7A36E3AF909CE6C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A80215ADDC96C8F4D6777580 /* AppSettings.swift */,
+				CD2302D69389990298186F6C /* ChecklistItem.swift */,
+				196AD55AB2D39FBE4677BB0C /* PomodoroSettings.swift */,
+				1D4329C56B50F06F60DABBAA /* Preset.swift */,
+				21E5CD92380EDBF6E4820CEC /* SessionRecord.swift */,
+				FE3121640A23AE179E120754 /* TimerMode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		93935E517C8A0946CFCF7B9D = {
+			isa = PBXGroup;
+			children = (
+				94D80B41AB9430B1882723E0 /* iOS */,
+				3A8C1283C4E1BB4F6855D353 /* macOS */,
+				EFBB6AD614BC98751150E754 /* Shared */,
+				10E2F5A350577413076F04B4 /* Widgets */,
+				551138FD8DA4B1DC4CE1CC90 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		94D80B41AB9430B1882723E0 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				187F28803BDA44C699D1508F /* ProductivityTimerApp.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		C81D98C269E72902D6570B4E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				98D2D2A681983B5FDAE6AE7B /* Haptics.swift */,
+				ABEE7D5471979A984CF7BE69 /* LiveActivityController.swift */,
+				ED9C6AF66704DBC1C20A875A /* NotificationManager.swift */,
+				C0813A5BF563C8AFC73D7600 /* ScreenWake.swift */,
+				B0034BD83A7F1B410A0C5C6A /* Sound.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D152F3D455BC8AEBE7931B2E /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				B845567B2DA95EAAB326D970 /* Formatting.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		EFBB6AD614BC98751150E754 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				00975678024B7321A460D81A /* Assets.xcassets */,
+				2C66308E8A9DC8C1999075F4 /* Core */,
+				D152F3D455BC8AEBE7931B2E /* Helpers */,
+				892F566EA7A36E3AF909CE6C /* Models */,
+				C81D98C269E72902D6570B4E /* Services */,
+				71ECBA7403E99AB249208AA4 /* Store */,
+				35925F593F75A679BD374832 /* Theme */,
+				4E151641D661CADAB87EE727 /* Views */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		330F34C4243BDD8E813D4FBE /* TempoWidgetsMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E0C5FAA509C5A4339EBC22D /* Build configuration list for PBXNativeTarget "TempoWidgetsMac" */;
+			buildPhases = (
+				29B1E57B1AD53021E7E22D21 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TempoWidgetsMac;
+			packageProductDependencies = (
+			);
+			productName = TempoWidgetsMac;
+			productReference = 795E422D77546B6F45AFE9C3 /* TempoWidgetsMac.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6F2FCE8CE152C22E7B575E62 /* TempoIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF387AAEBDB7856F22565E13 /* Build configuration list for PBXNativeTarget "TempoIOS" */;
+			buildPhases = (
+				0822B06A2504C4620F8A2D19 /* Sources */,
+				48873F1D38A958466545CA2A /* Resources */,
+				CC28466E7BE068DACE25C1A8 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6D2944DDE75718DD39CDDA93 /* PBXTargetDependency */,
+			);
+			name = TempoIOS;
+			packageProductDependencies = (
+			);
+			productName = TempoIOS;
+			productReference = DD684D6C67955C48D541D7D4 /* TempoIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C682A48C076C0587EA97D4AA /* TempoWidgetsIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2FAD8E70367BE1A31C4AFB62 /* Build configuration list for PBXNativeTarget "TempoWidgetsIOS" */;
+			buildPhases = (
+				DE95A31F72E2E2CD045832AB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TempoWidgetsIOS;
+			packageProductDependencies = (
+			);
+			productName = TempoWidgetsIOS;
+			productReference = BD0634E3CF169BFB45DC0763 /* TempoWidgetsIOS.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DC05ED32C5ABBEEA8DB770C2 /* TempoMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D595BE3CEB013B9F9F804E14 /* Build configuration list for PBXNativeTarget "TempoMac" */;
+			buildPhases = (
+				B9BCD9CB0FC7ECB0C6B23A96 /* Sources */,
+				EDA042D76D1A38FC4116DB58 /* Resources */,
+				E1B0EF36D3FE9A2F437CB1BB /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CDA27B72FDEA8139F2FDDBE9 /* PBXTargetDependency */,
+			);
+			name = TempoMac;
+			packageProductDependencies = (
+			);
+			productName = TempoMac;
+			productReference = 95DE6122398FEC444E9B21BC /* TempoMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD30179AB18F679D26066274 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					330F34C4243BDD8E813D4FBE = {
+						DevelopmentTeam = 95GMV93KV2;
+						ProvisioningStyle = Automatic;
+					};
+					6F2FCE8CE152C22E7B575E62 = {
+						DevelopmentTeam = 95GMV93KV2;
+						ProvisioningStyle = Automatic;
+					};
+					C682A48C076C0587EA97D4AA = {
+						DevelopmentTeam = 95GMV93KV2;
+						ProvisioningStyle = Automatic;
+					};
+					DC05ED32C5ABBEEA8DB770C2 = {
+						DevelopmentTeam = 95GMV93KV2;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A3328757661089AFC83B412A /* Build configuration list for PBXProject "Tempo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 93935E517C8A0946CFCF7B9D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 551138FD8DA4B1DC4CE1CC90 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6F2FCE8CE152C22E7B575E62 /* TempoIOS */,
+				DC05ED32C5ABBEEA8DB770C2 /* TempoMac */,
+				C682A48C076C0587EA97D4AA /* TempoWidgetsIOS */,
+				330F34C4243BDD8E813D4FBE /* TempoWidgetsMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		48873F1D38A958466545CA2A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B800E8D61D674CDFACAD69D3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDA042D76D1A38FC4116DB58 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F855F2DD670572762BE25857 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0822B06A2504C4620F8A2D19 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5EABFE7007AF9ABED168E35 /* AppGroup.swift in Sources */,
+				CCE122F751CA580F6053F943 /* AppSettings.swift in Sources */,
+				D8BF7F98E4CAAF1385690AD2 /* AppStore.swift in Sources */,
+				3A4E4BF0BF8A4A8B0CF486A7 /* ChecklistItem.swift in Sources */,
+				AC28C215A21CF0A4974F8EA8 /* ChecklistView.swift in Sources */,
+				B1C856E09E1B90A9F3A03E29 /* CycleDots.swift in Sources */,
+				4B03D3AFA2AD9CC11B7EF9C9 /* FocusView.swift in Sources */,
+				F58FBB1F35E545C833287D03 /* Formatting.swift in Sources */,
+				02428A92C9DA8E31237A0585 /* Haptics.swift in Sources */,
+				41956B934084D937977ACF01 /* HistoryView.swift in Sources */,
+				5D37B4BA7F50402B2DD6D82E /* LiveActivityController.swift in Sources */,
+				03A3799C0E4B63E6676D63F9 /* ModeSwitcher.swift in Sources */,
+				0CDB25C298377D03D6CE6EDD /* NotificationManager.swift in Sources */,
+				1C7A5BB1BD77D63AE62DA6C3 /* Persisted.swift in Sources */,
+				9145A87FA82655C286AAA44E /* PomodoroSettings.swift in Sources */,
+				037320D12D6D2522FD62A3EE /* Preset.swift in Sources */,
+				137335A8C73DA5A951BB8870 /* PresetBar.swift in Sources */,
+				777693BA1308AA63FFE6E2C5 /* ProductivityTimerApp.swift in Sources */,
+				263BB8C71AD2E9D9B6B9ED3C /* RootView.swift in Sources */,
+				8BA125F1CB6D642181655B86 /* ScreenWake.swift in Sources */,
+				F665F5BBE9D47F024AC60E65 /* SessionRecord.swift in Sources */,
+				A38D1404021C70F5CE77CE57 /* SettingsView.swift in Sources */,
+				0DD544C5F13B91497A8C3B50 /* Sound.swift in Sources */,
+				AD316E2AAD3C431BA5FEC8C8 /* Theme.swift in Sources */,
+				E72A49967B2B83D2EE2806A5 /* TimerActivityAttributes.swift in Sources */,
+				3B96E304D57D1C18EFDA07B6 /* TimerControls.swift in Sources */,
+				2A00453B4E51DDEFCABB7665 /* TimerEngine.swift in Sources */,
+				5537C153041276177CBB6274 /* TimerMode.swift in Sources */,
+				0756A94B3F3573D084E11631 /* TimerRing.swift in Sources */,
+				BA51C4778B5079A92EC6FDC3 /* TimerSnapshot.swift in Sources */,
+				43ADA4A80D22D5D5B2A05BB1 /* WallClock.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29B1E57B1AD53021E7E22D21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7259D191E478AC96E199C4A9 /* AppGroup.swift in Sources */,
+				9982DEBB850BA30577782E77 /* AppSettings.swift in Sources */,
+				052312ACF506D742CA1B3C83 /* ChecklistItem.swift in Sources */,
+				C3056CE5A6600A777C7E98D1 /* CycleDots.swift in Sources */,
+				6C850733F2CBCB91A3582966 /* Formatting.swift in Sources */,
+				E2C8427156E9749B7F28D5D5 /* Persisted.swift in Sources */,
+				71825D3A87B7CD335F0951E1 /* PomodoroSettings.swift in Sources */,
+				AA8BFC1A8AE1BFF9C4F29F9F /* Preset.swift in Sources */,
+				2FDBDE6594CF5B1B69E4D243 /* SessionRecord.swift in Sources */,
+				0DB42422B1A17102F8B05719 /* TempoWidgetBundle.swift in Sources */,
+				9B511871D45C95BB1B910870 /* Theme.swift in Sources */,
+				00DD1E95A94DD3EA94076760 /* TimerActivityAttributes.swift in Sources */,
+				BAFC65BFE8424C50CE6BA6B1 /* TimerLiveActivity.swift in Sources */,
+				4EAB3F37B806D4CEF2338D67 /* TimerMode.swift in Sources */,
+				A0F98B74ED671FDA42C54F82 /* TimerSnapshot.swift in Sources */,
+				1626D8F2C7DF0D42D274293C /* TimerWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9BCD9CB0FC7ECB0C6B23A96 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B03944629FF53BD3EA18012B /* AppGroup.swift in Sources */,
+				3B93A24EA09C1E4A32B30567 /* AppSettings.swift in Sources */,
+				E3F502AA774707E05F56BA76 /* AppStore.swift in Sources */,
+				DCE0BB18B4B1D175FB1A9353 /* ChecklistItem.swift in Sources */,
+				584BAE3BC247D54BB83FFD8A /* ChecklistView.swift in Sources */,
+				C850B9E73B7E25D9DF73024F /* CycleDots.swift in Sources */,
+				B62FC58BA3C3DFD60E72BD3A /* FocusView.swift in Sources */,
+				C3A93B2E26CFA2ED8DA97B85 /* FocusWindow.swift in Sources */,
+				66794C55E550B5F46C19017A /* Formatting.swift in Sources */,
+				D8515117F8455E51E475017A /* Haptics.swift in Sources */,
+				2CFB5C733B41DDAAF67328B6 /* HistoryView.swift in Sources */,
+				617C79DEBDFA7E9E30876E96 /* LiveActivityController.swift in Sources */,
+				032EB12D5F229DEBBD0D4F32 /* MenuBarContent.swift in Sources */,
+				C5E3566D3D26D81101D149AD /* ModeSwitcher.swift in Sources */,
+				1F0F0F8800AE03AE2607F3D3 /* NotificationManager.swift in Sources */,
+				E4E1A196020F2F804BB9A0A8 /* Persisted.swift in Sources */,
+				E5F804335B9D87855A28ED29 /* PomodoroSettings.swift in Sources */,
+				380640E6BC52CAF00A53C658 /* Preset.swift in Sources */,
+				43345B906C241C49B7CA04F8 /* PresetBar.swift in Sources */,
+				4A931CC074A5DBA37FD3DE0B /* ProductivityTimerApp.swift in Sources */,
+				F262DEA3DD9356C84B440EBD /* RootView.swift in Sources */,
+				D99B176C42961E231A9FD837 /* ScreenWake.swift in Sources */,
+				39B06A4255A192BAEA6BCF61 /* SessionRecord.swift in Sources */,
+				C88EB544468559E4EE01293D /* SettingsView.swift in Sources */,
+				DC7C64FC0E24E215A6BFE8A6 /* Sound.swift in Sources */,
+				5A9CC5AC7E4D20970BE8ECB9 /* Theme.swift in Sources */,
+				1AD7C604E245FAFF9F9CB052 /* TimerActivityAttributes.swift in Sources */,
+				ADA8FC043D93A53F1FF7B55F /* TimerControls.swift in Sources */,
+				302C9A946D6E406057CBB49D /* TimerEngine.swift in Sources */,
+				4B8B85EFBA55351580D53848 /* TimerMode.swift in Sources */,
+				C5ADC2CD06D8C31F9A463DA7 /* TimerRing.swift in Sources */,
+				443A8A24557EF45A22091B1A /* TimerSnapshot.swift in Sources */,
+				185CBB656BB6572437718976 /* WallClock.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE95A31F72E2E2CD045832AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6B6438534CBF94377DF07F3 /* AppGroup.swift in Sources */,
+				231C2161D394CA9B9D4DE040 /* AppSettings.swift in Sources */,
+				D831BCB82974B1AC69839884 /* ChecklistItem.swift in Sources */,
+				6DEA1AF35CE7758157E69382 /* CycleDots.swift in Sources */,
+				5448932DBCCE2C40C1AF07B5 /* Formatting.swift in Sources */,
+				F5D44C98DE801C06EB921F66 /* Persisted.swift in Sources */,
+				32B29FCDD32992232937F411 /* PomodoroSettings.swift in Sources */,
+				CCBED5EE0E4A05F45FF40BB6 /* Preset.swift in Sources */,
+				47CD392DF791AE98656D429E /* SessionRecord.swift in Sources */,
+				AFEA0F503003BD356E29CA6A /* TempoWidgetBundle.swift in Sources */,
+				735053E4457A00FA2B9455D3 /* Theme.swift in Sources */,
+				DDB0A9DE3164B5E21E71A6D8 /* TimerActivityAttributes.swift in Sources */,
+				938A61DBFDE46287FB599E60 /* TimerLiveActivity.swift in Sources */,
+				A68D5CBA4C9EF566BAEC7CB5 /* TimerMode.swift in Sources */,
+				2AD880B190801F618B1D5E26 /* TimerSnapshot.swift in Sources */,
+				D32E860FE2BEB08AA482E0D7 /* TimerWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6D2944DDE75718DD39CDDA93 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C682A48C076C0587EA97D4AA /* TempoWidgetsIOS */;
+			targetProxy = 19E31273B351708D87C7F9CE /* PBXContainerItemProxy */;
+		};
+		CDA27B72FDEA8139F2FDDBE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 330F34C4243BDD8E813D4FBE /* TempoWidgetsMac */;
+			targetProxy = 2745CCF93EB9CCB8B9BC744D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		316B2AAA913C5EA0FC6B8F89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 95GMV93KV2;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		46CA665510E85B60C7DBB42A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		546EF54188B49A11E4072B44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo.widgets;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		846522A5C251D9039B11FCBE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A43E8332B4882646B3660D8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 95GMV93KV2;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		BF9F3138BB1A8C72FC4A9EDA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/iOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D0B6901AD63553ACFBB192C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/iOS.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E54996AD0F00A8A79DDB2058 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo.widgets;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E5DD9CDA91EA00132846A8C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/iOS.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FD410846D58915D55711702A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/iOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishekbarve.tempo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2FAD8E70367BE1A31C4AFB62 /* Build configuration list for PBXNativeTarget "TempoWidgetsIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5DD9CDA91EA00132846A8C8 /* Debug */,
+				D0B6901AD63553ACFBB192C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9E0C5FAA509C5A4339EBC22D /* Build configuration list for PBXNativeTarget "TempoWidgetsMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				546EF54188B49A11E4072B44 /* Debug */,
+				E54996AD0F00A8A79DDB2058 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A3328757661089AFC83B412A /* Build configuration list for PBXProject "Tempo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A43E8332B4882646B3660D8E /* Debug */,
+				316B2AAA913C5EA0FC6B8F89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BF387AAEBDB7856F22565E13 /* Build configuration list for PBXNativeTarget "TempoIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF9F3138BB1A8C72FC4A9EDA /* Debug */,
+				FD410846D58915D55711702A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D595BE3CEB013B9F9F804E14 /* Build configuration list for PBXNativeTarget "TempoMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46CA665510E85B60C7DBB42A /* Debug */,
+				846522A5C251D9039B11FCBE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD30179AB18F679D26066274 /* Project object */;
+}

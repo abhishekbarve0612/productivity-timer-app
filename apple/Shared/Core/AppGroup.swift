@@ -1,23 +1,39 @@
 import Foundation
 
-/// Identifiers shared across the app, widget extension, and Live Activity.
+/// Identifiers and storage shared across the app, widget extension, and Live
+/// Activity.
 ///
-/// An **App Group** is the only way separate processes (the main app and the
-/// widget/Live-Activity extension run in *different* processes) can share data.
-/// The shared `UserDefaults` suite below is the channel we use to publish the
-/// current timer state so the widgets can render it without the app running.
+/// ## Why this no longer uses an App Group container by default
+/// An App Group is the classic way two processes (the app and its widget
+/// extension) share `UserDefaults`. But on recent macOS, the *first* access to
+/// a group container triggers the modal **"… would like to access data from
+/// other apps"** privacy prompt. Because the app loads its entire persisted
+/// state synchronously on the main thread at launch (`AppStore.init`), that
+/// prompt blocked the main thread before the window could appear — the app
+/// looked like it launched (Dock icon) but showed nothing.
 ///
-/// > Tinker: if you change your bundle prefix in `project.yml`, update these to
-/// > match, and enable the **App Groups** capability for *both* targets in Xcode
-/// > with the same `group.…` identifier. Mismatched IDs are the #1 reason a
-/// > widget shows stale or empty data.
+/// The app's own settings/history/presets never actually needed to be shared,
+/// so we store them in the normal per-app `UserDefaults` (`.standard`, which on
+/// a sandboxed app is the app's private container — no prompt, no blocking).
+///
+/// The only data the widget genuinely needs is the live `TimerSnapshot`, and a
+/// macOS desktop widget that reads shared state is a secondary feature. If you
+/// want it later, set `useAppGroup = true` *and* keep the App Groups capability
+/// on both targets — accept that it reintroduces the one-time privacy prompt.
 enum AppGroup {
-    /// Must match the App Group capability added to every target.
-    static let identifier = "group.app.tempo"
+    /// Must match the App Groups capability if `useAppGroup` is enabled.
+    static let identifier = "group.com.abhishekbarve.tempo"
 
-    /// Shared defaults suite used to publish `TimerSnapshot` to widgets.
+    /// Flip to `true` to route storage through the shared App Group container
+    /// (needed for live widget data; reintroduces the macOS privacy prompt).
+    static let useAppGroup = false
+
+    /// Defaults suite used for all persisted state.
     static var defaults: UserDefaults {
-        UserDefaults(suiteName: identifier) ?? .standard
+        guard useAppGroup, let suite = UserDefaults(suiteName: identifier) else {
+            return .standard
+        }
+        return suite
     }
 
     /// Storage keys live in one place so the writer (app) and readers
